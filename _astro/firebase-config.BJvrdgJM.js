@@ -1,0 +1,1 @@
+var e={apiKey:`AIzaSyCNJtpfqei531a2GGmw8SuBay-R2I8CpKk`,authDomain:`vna-wedding.firebaseapp.com`,databaseURL:`https://vna-wedding-default-rtdb.europe-west1.firebasedatabase.app`,projectId:`vna-wedding`,storageBucket:`vna-wedding.firebasestorage.app`,messagingSenderId:`1033869229130`,appId:`1:1033869229130:web:0900ed2ba6ea517054bab3`};export{e as t};
